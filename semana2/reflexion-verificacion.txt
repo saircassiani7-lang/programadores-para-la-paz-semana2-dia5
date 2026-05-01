@@ -12,3 +12,11 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
 Respuesta:
+
+1. No se debe compartir información sin verificar para evitar la propagación de noticias falsas, proteger la seguridad personal y prevenir la desinformación. Compartir contenido no verificado puede dañar reputaciones, causar pánico innecesario y facilitar el robo de identidad o fraudes financieros. La verificación asegura la calidad de los datos y fomenta una ciudadanía digital responsable.
+
+2. La verificación responsable ayuda a proteger a una comunidad al actuar como un escudo contra la desinformación, asegurando que las decisiones colectivas e individuales se basen en datos precisos, veraces y contextualizados. En un entorno saturado de información, este proceso—que incluye la revisión de hechos (fact-checking) y la vigilancia basada en la comunidad—permite identificar y detener rumores, bulos o noticias falsas que pueden causar pánico, división social o riesgos de seguridad.
+
+3. La accesibilidad digital es una forma de inclusión porque garantiza que personas con discapacidades (visuales, auditivas, motoras o cognitivas) puedan percibir, entender, navegar e interactuar con la web y tecnologías de asistencia de manera autónoma. Elimina barreras técnicas que impiden el acceso a información, servicios y oportunidades digitales, promoviendo la igualdad.
+
+4. Tien todo que ver, ya que gracias a esta formulario podemos participar las comunidades para gestionar mejor la informacion que encontramos y saber filtrar quenos sirve y que nos resta.
